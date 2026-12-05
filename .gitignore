@@ -1,0 +1,48 @@
+# Local environment and credential material
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+credentials/
+secrets/
+credentials.json
+credentials.local.*
+n8n-credentials*.json
+secrets.json
+secrets.local.*
+api-key.*
+api-keys.*
+api_key.*
+api_keys.*
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Local dependencies and virtual environments
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Generated media, temporary data, and logs
+outputs/
+generated-media/
+tmp/
+temp/
+*.tmp
+*.swp
+*.log
+logs/
+.cache/
+.pytest_cache/
+
+# Local backups and runtime exports
+backup/
+backups/
+*.bak
+*.backup
+*.sqlite
+*.sqlite3

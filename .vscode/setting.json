@@ -1,0 +1,4 @@
+{
+    "chatgpt.runCodexInWindowsSubsystemForLinux": false,
+    "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
